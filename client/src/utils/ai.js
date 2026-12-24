@@ -102,6 +102,11 @@ export async function askDocuEaseAI({ question, lang, selectedState, selectedDis
     });
     const data = await res.json().catch(() => null);
     if (!res.ok) {
+      // Static hosts without backend routes return HTML 404 for /api/ai-chat
+      if (!data && res.status === 404) {
+        const local = getLocalAssistantReply(question, lang, selectedState, selectedDistrict);
+        return { ...local, mode: 'demo' };
+      }
       throw new Error(data?.error || 'Unable to get an AI response right now.');
     }
     if (data && typeof data.reply === 'string' && data.reply.trim()) {
