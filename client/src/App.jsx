@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import OpeningIntro from './components/OpeningIntro.jsx';
+import IntroAnimation from './components/IntroAnimation.jsx';
 import Navbar from './components/Navbar.jsx';
 import Footer from './components/Footer.jsx';
 import HomePage, { HeroSection } from './pages/HomePage.jsx';
@@ -133,13 +133,16 @@ export default function App() {
 
   return (
     <>
-      <OpeningIntro
+      <IntroAnimation
         active={introActive}
         onExitStart={() => {
           setHeroReady(true);
           setHeroRevealKey((k) => k + 1);
         }}
-        onComplete={() => setIntroActive(false)}
+        onComplete={() => {
+          setIntroActive(false);
+          setHeroReady(true);
+        }}
       />
 
       <div className="hero-wrapper">

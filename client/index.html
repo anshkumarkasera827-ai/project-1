@@ -11,7 +11,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
   <script>
     (function () {
       try {
@@ -24,10 +24,15 @@
       } catch (e) {
         document.documentElement.setAttribute('data-theme', 'light');
       }
-      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var alreadyPlayed = false;
+      try {
+        alreadyPlayed = sessionStorage.getItem('docuease_intro_played_v1') === 'played';
+      } catch (e) {
+        alreadyPlayed = false;
+      }
       var h = window.location.hash || '';
       var isHome = !h || h === '#' || h === '#/';
-      if (!reduced && isHome) {
+      if (!alreadyPlayed && isHome) {
         document.documentElement.classList.add('intro-active');
       }
     })();
