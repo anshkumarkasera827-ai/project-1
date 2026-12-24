@@ -1,0 +1,130 @@
+mutation CreateCategory {
+  category_insert(data: { name: "General" })
+}
+
+query GetCategory($id: UUID!) @auth(level: PUBLIC, insecureReason: "Publicly accessible categories") {
+  category(id: $id) {
+    name
+    iconUrl
+  }
+}
+
+query ListCategories @auth(level: PUBLIC, insecureReason: "Publicly accessible categories") {
+  categories {
+    name
+  }
+}
+
+mutation UpdateCategory($id: UUID!, $name: String!) @auth(level: USER) {
+  category_update(id: $id, data: { name: $name })
+}
+
+mutation DeleteCategory($id: UUID!) @auth(level: USER) {
+  category_delete(id: $id)
+}
+
+mutation CreateService($name: String!, $desc: String!, $catId: UUID!) @auth(level: USER) {
+  service_insert(data: { name: $name, description: $desc, categoryId: $catId })
+}
+
+query GetService($id: UUID!) @auth(level: PUBLIC, insecureReason: "Publicly accessible service information") {
+  service(id: $id) {
+    name
+    description
+  }
+}
+
+query ListServices @auth(level: PUBLIC, insecureReason: "Publicly accessible service information") {
+  services {
+    name
+  }
+}
+
+mutation UpdateService($id: UUID!, $desc: String!) @auth(level: USER) {
+  service_update(id: $id, data: { description: $desc })
+}
+
+mutation DeleteService($id: UUID!) @auth(level: USER) {
+  service_delete(id: $id)
+}
+
+mutation CreateDocumentRequirement($name: String!, $servId: UUID!) @auth(level: USER) {
+  documentRequirement_insert(data: { name: $name, isMandatory: true, serviceId: $servId })
+}
+
+query GetDocumentRequirement($id: UUID!) @auth(level: PUBLIC, insecureReason: "Public documentation requirements") {
+  documentRequirement(id: $id) {
+    name
+    isMandatory
+  }
+}
+
+query ListDocumentRequirements @auth(level: PUBLIC, insecureReason: "Public documentation requirements") {
+  documentRequirements {
+    name
+  }
+}
+
+mutation UpdateDocumentRequirement($id: UUID!, $isMandatory: Boolean!) @auth(level: USER) {
+  documentRequirement_update(id: $id, data: { isMandatory: $isMandatory })
+}
+
+mutation DeleteDocumentRequirement($id: UUID!) @auth(level: USER) {
+  documentRequirement_delete(id: $id)
+}
+
+mutation CreateFeeStructure($amount: Float!, $currency: String!, $servId: UUID!) @auth(level: USER) {
+  feeStructure_insert(data: { amount: $amount, currency: $currency, serviceId: $servId })
+}
+
+query GetFeeStructure($id: UUID!) @auth(level: PUBLIC, insecureReason: "Public fee structures") {
+  feeStructure(id: $id) {
+    amount
+    currency
+  }
+}
+
+query ListFeeStructures @auth(level: PUBLIC, insecureReason: "Public fee structures") {
+  feeStructures {
+    amount
+    currency
+  }
+}
+
+mutation UpdateFeeStructure($id: UUID!, $amount: Float!) @auth(level: USER) {
+  feeStructure_update(id: $id, data: { amount: $amount })
+}
+
+mutation DeleteFeeStructure($id: UUID!) @auth(level: USER) {
+  feeStructure_delete(id: $id)
+}
+
+mutation SaveService($servId: UUID!, $note: String) @auth(level: USER) {
+  userSavedService_insert(data: {
+    userId_expr: "auth.uid",
+    serviceId: $servId,
+    note: $note
+  })
+}
+
+query GetMySavedService($id: UUID!) @auth(level: USER) {
+  userSavedService(id: $id) {
+    note
+    service { name }
+  }
+}
+
+query ListMySavedServices @auth(level: USER) {
+  userSavedServices(where: { userId: { eq_expr: "auth.uid" } }) {
+    note
+    service { name }
+  }
+}
+
+mutation UpdateSavedService($id: UUID!, $note: String) @auth(level: USER) {
+  userSavedService_update(id: $id, data: { note: $note })
+}
+
+mutation DeleteSavedService($id: UUID!) @auth(level: USER) {
+  userSavedService_delete(id: $id)
+}

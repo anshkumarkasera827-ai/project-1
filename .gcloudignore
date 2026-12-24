@@ -1,0 +1,13 @@
+.gcloudignore
+.git
+.gitignore
+.env
+.env.*
+node_modules/
+data/
+dataconnect/
+src/
+README.md
+package*.json
+firebase.json
+.firebaserc

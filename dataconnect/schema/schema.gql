@@ -1,0 +1,32 @@
+type Category @table {
+  name: String!
+  iconUrl: String
+}
+
+type Service @table {
+  name: String!
+  description: String!
+  category: Category!
+  processingTime: String
+}
+
+type DocumentRequirement @table {
+  name: String!
+  description: String
+  isMandatory: Boolean!
+  service: Service!
+}
+
+type FeeStructure @table {
+  amount: Float!
+  currency: String!
+  paymentMethod: String
+  validityPeriod: String
+  service: Service!
+}
+
+type UserSavedService @table {
+  userId: String!
+  note: String
+  service: Service!
+}

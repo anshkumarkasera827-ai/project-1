@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "site": "gdg-1-1d127",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "/api/**",
+        "run": {
+          "serviceId": "docuease-api",
+          "region": "asia-south1"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+mutation SeedAllData @transaction @auth(level: USER) {
+  category_insertMany(data: [
+    { name: "Electronics" },
+    { name: "Home Services" },
+    { name: "Professional" }
+  ])
+  service_insertMany(data: [
+    { name: "Repair", description: "Fix electronics", category: { id: "00000000-0000-0000-0000-000000000001" } },
+    { name: "Cleaning", description: "Deep cleaning", category: { id: "00000000-0000-0000-0000-000000000002" } },
+    { name: "Legal", description: "Legal advice", category: { id: "00000000-0000-0000-0000-000000000003" } }
+  ])
+  documentRequirement_insertMany(data: [
+    { name: "ID Card", isMandatory: true, service: { id: "00000000-0000-0000-0000-000000000001" } },
+    { name: "Receipt", isMandatory: false, service: { id: "00000000-0000-0000-0000-000000000001" } },
+    { name: "Contract", isMandatory: true, service: { id: "00000000-0000-0000-0000-000000000003" } }
+  ])
+  feeStructure_insertMany(data: [
+    { amount: 50.0, currency: "USD", service: { id: "00000000-0000-0000-0000-000000000001" } },
+    { amount: 100.0, currency: "USD", service: { id: "00000000-0000-0000-0000-000000000002" } },
+    { amount: 250.0, currency: "USD", service: { id: "00000000-0000-0000-0000-000000000003" } }
+  ])
+  userSavedService_insertMany(data: [
+    { userId: "user123", note: "Top priority", service: { id: "00000000-0000-0000-0000-000000000001" } },
+    { userId: "user123", note: "Consider later", service: { id: "00000000-0000-0000-0000-000000000002" } },
+    { userId: "user456", note: "Pending", service: { id: "00000000-0000-0000-0000-000000000003" } }
+  ])
+}
