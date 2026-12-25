@@ -111,8 +111,8 @@ export default function ChatWidget({
           <SignalOrb
             state={orbState}
             size={42}
-            color="#2563eb"
-            highlight="#60a5fa"
+            color="#facc15"
+            highlight="#fde047"
             followPointer={false}
             ariaLabel={`DocuEase AI assistant ${orbState}`}
           />

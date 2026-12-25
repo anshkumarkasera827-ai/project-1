@@ -140,7 +140,7 @@ export function HeroSection({
           dotSize={3}
           gap={24}
           baseColor={isDark ? '#1e293b' : '#cbd5e1'}
-          activeColor={isDark ? '#60a5fa' : '#2563eb'}
+          activeColor={isDark ? '#facc15' : '#eab308'}
           proximity={130}
           strength={0.65}
           swell={0.5}
@@ -287,7 +287,7 @@ export function HeroSection({
 
           <SpotlightCard
             theme={isDark ? 'dark' : 'light'}
-            spotlightColor="#2563eb"
+            spotlightColor="#eab308"
             intensity={0.14}
             borderGlow={0.85}
             className={`cert-card spotlight-cert-card${heroReady ? ' in' : ''}`}
@@ -341,7 +341,7 @@ export default function HomePage({ selectedState, selectedDistrict, theme = 'lig
               <SpotlightCard
                 key={item.slug}
                 theme={isDark ? 'dark' : 'light'}
-                spotlightColor="#2563eb"
+                spotlightColor="#eab308"
                 intensity={0.13}
                 borderGlow={0.75}
                 className="service-card spotlight-service-card"
@@ -391,7 +391,7 @@ export default function HomePage({ selectedState, selectedDistrict, theme = 'lig
                   <SpotlightCard
                     key={card.key}
                     theme={isDark ? 'dark' : 'light'}
-                    spotlightColor="#2563eb"
+                    spotlightColor="#eab308"
                     intensity={0.12}
                     borderGlow={0.7}
                     className="category-card spotlight-category-card"

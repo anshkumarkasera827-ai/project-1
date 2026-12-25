@@ -9,7 +9,7 @@ export default function Footer() {
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
                   <path d="M6 3h8l4 4v14H6V3z" fill="#ffffff" />
                   <path d="M14 3v4h4" fill="#cbd5e1" />
-                  <path d="M9 13.5l2 2 4-4" stroke="#2563eb" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+                  <path d="M9 13.5l2 2 4-4" stroke="#eab308" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
               <span className="brand-name" style={{ color: '#ffffff' }}>DocuEase AI</span>

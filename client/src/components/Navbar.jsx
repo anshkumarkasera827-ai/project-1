@@ -126,7 +126,7 @@ export default function Navbar({
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
               <path d="M6 3h8l4 4v14H6V3z" fill="#ffffff" />
               <path d="M14 3v4h4" fill="#cbd5e1" />
-              <path d="M9 13.5l2 2 4-4" stroke="#2563eb" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+              <path d="M9 13.5l2 2 4-4" stroke="#eab308" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </div>
           <span className="brand-name">DocuEase AI</span>
@@ -177,7 +177,7 @@ export default function Navbar({
               <a className="nav-dropdown-link" href="#/category/education" onClick={() => setOpenDropdown(null)}><span>Education &amp; Scholarships</span><span className="nav-dropdown-meta">3</span></a>
               <a className="nav-dropdown-link" href="#/category/health" onClick={() => setOpenDropdown(null)}><span>Health &amp; Medical</span><span className="nav-dropdown-meta">3</span></a>
               <div className="nav-dropdown-footer">
-                <a className="nav-dropdown-link" href="#/categories" onClick={() => setOpenDropdown(null)} style={{ color: 'var(--blue)', fontWeight: 600 }}>
+                <a className="nav-dropdown-link" href="#/categories" onClick={() => setOpenDropdown(null)} style={{ color: 'var(--accent-text)', fontWeight: 600 }}>
                   Browse All 8 Categories →
                 </a>
               </div>

@@ -178,7 +178,8 @@
 
 .nav-link.is-active,
 .nav-link.is-hovered {
-  color: #ffffff;
+  color: var(--accent-ink);
+  font-weight: 600;
 }
 
 .nav-link svg {
@@ -231,7 +232,7 @@
 .nav-dropdown-link:hover,
 .nav-dropdown-link:focus-visible {
   background: var(--ground-ice);
-  color: var(--blue);
+  color: var(--accent-text);
 }
 
 .nav-dropdown-meta {
@@ -268,7 +269,7 @@
 
 .nav-text-link:hover,
 .nav-text-link.is-active {
-  color: var(--blue);
+  color: var(--accent-text);
 }
 
 .theme-control-group {
@@ -414,7 +415,7 @@
 .mobile-drawer a.active,
 .mobile-drawer button.active {
   background: var(--ground-ice);
-  color: var(--blue);
+  color: var(--accent-text);
 }
 
 /* ── HERO ── */
@@ -509,7 +510,7 @@
 
 .btn-primary {
   background: var(--blue);
-  color: #ffffff;
+  color: var(--accent-ink);
   border: none;
   border-radius: 14px;
   font-size: 14.5px;
@@ -583,7 +584,7 @@
 .search-result-item:hover,
 .search-result-item:focus-visible {
   background: var(--ground-ice);
-  color: var(--blue);
+  color: var(--accent-text);
 }
 
 .search-result-cat {
@@ -670,7 +671,7 @@
 .hero-location-pill button {
   background: none;
   border: none;
-  color: var(--blue);
+  color: var(--accent-text);
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
@@ -827,7 +828,7 @@
 .why-stats-row {
   margin-top: 24px;
   padding-top: 20px;
-  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  border-top: 1px solid rgba(8, 39, 71, 0.22);
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 14px;
@@ -837,13 +838,13 @@
   font-family: var(--font-serif);
   font-size: 30px;
   line-height: 1.1;
-  color: #ffffff;
+  color: var(--accent-ink);
 }
 
 .why-stat-label {
   margin-top: 4px;
   font-size: 12.5px;
-  color: rgba(255, 255, 255, 0.85);
+  color: var(--navy-dark);
 }
 
 .bento-section {
@@ -1094,7 +1095,7 @@
   margin-top: 14px;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--accent-text);
 }
 
 /* How It Works */
@@ -1147,7 +1148,7 @@
   height: 18px;
 }
 
-.step-tile-blue { background: var(--blue); color: #ffffff; }
+.step-tile-blue { background: var(--blue); color: var(--accent-ink); }
 .step-tile-yellow { background: var(--yellow); color: var(--navy); }
 .step-tile-orange { background: var(--orange); color: var(--navy); }
 .step-tile-navy { background: var(--surface-navy); color: #ffffff; }
@@ -1231,14 +1232,14 @@
   font-size: 24px;
   line-height: 30px;
   font-weight: 400;
-  color: #ffffff;
+  color: var(--accent-ink);
 }
 
 .why-card-copy {
   margin-top: 18px;
   font-size: 15.5px;
   line-height: 24px;
-  color: rgba(255, 255, 255, 0.94);
+  color: var(--navy-dark);
 }
 
 .btn-white {
@@ -1285,14 +1286,14 @@
   line-height: 1.14;
   font-weight: 400;
   letter-spacing: -0.88px;
-  color: #ffffff;
+  color: var(--accent-ink);
 }
 
 .ai-blue-desc {
   margin-top: 18px;
   font-size: 16px;
   line-height: 25px;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--navy-dark);
   max-width: 390px;
 }
 
@@ -1353,14 +1354,14 @@
 }
 
 .lang-chip:hover {
-  border-color: var(--blue);
-  color: var(--blue);
+  border-color: var(--blue-hover);
+  color: var(--accent-text);
 }
 
 .lang-chip.is-hindi {
   background: var(--ground-ice);
-  color: var(--blue);
-  border-color: var(--blue);
+  color: var(--accent-text);
+  border-color: var(--blue-hover);
   font-weight: 600;
 }
 
@@ -1377,8 +1378,9 @@
 .chat-bubble-user {
   align-self: flex-end;
   background: var(--blue);
-  color: #ffffff;
+  color: var(--accent-ink);
   font-size: 14px;
+  font-weight: 500;
   line-height: 21px;
   padding: 12px 16px;
   border-radius: 14px;
@@ -1402,7 +1404,7 @@
   margin-top: 8px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--accent-text);
   text-decoration: underline;
 }
 
@@ -1465,7 +1467,7 @@
   height: 38px;
   border-radius: 999px;
   background: var(--blue);
-  color: #ffffff;
+  color: var(--accent-ink);
   border: none;
   display: flex;
   align-items: center;
@@ -1682,8 +1684,8 @@
 }
 
 .contact-input:focus {
-  border-color: var(--blue);
-  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+  border-color: var(--blue-deep);
+  box-shadow: 0 0 0 3px rgba(234, 179, 8, 0.22);
 }
 
 .contact-input.input-error {
@@ -1828,6 +1830,7 @@
 
 .social-btn:hover {
   background: var(--blue);
+  color: var(--accent-ink);
 }
 
 .social-btn svg {
@@ -1923,7 +1926,7 @@
 .breadcrumbs a {
   background: none;
   border: none;
-  color: var(--blue);
+  color: var(--accent-text);
   font-weight: 500;
   cursor: pointer;
   font-size: 13.5px;
@@ -1945,8 +1948,8 @@
 }
 
 .btn-back:hover {
-  border-color: var(--blue);
-  color: var(--blue);
+  border-color: var(--blue-deep);
+  color: var(--accent-text);
 }
 
 .subpage-hero-card {
@@ -2051,7 +2054,7 @@
 .checklist-progress {
   font-size: 13px;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--accent-text);
   background: var(--ground-ice);
   padding: 4px 10px;
   border-radius: 999px;
@@ -2135,7 +2138,7 @@
   height: 28px;
   border-radius: 999px;
   background: var(--ground-ice);
-  color: var(--blue);
+  color: var(--accent-text);
   font-weight: 700;
   font-size: 13px;
   display: flex;
@@ -2172,7 +2175,7 @@
 .legal-tab.active {
   background: var(--blue);
   border-color: var(--blue);
-  color: #ffffff;
+  color: var(--accent-ink);
 }
 
 /* ── MOTION CLASSES ── */
@@ -2511,7 +2514,7 @@ html.intro-active .intro3d-overlay {
 .intro3d-bg {
   position: absolute;
   inset: 0;
-  background: #2563EB;
+  background: #FACC15;
   z-index: 0;
 }
 
@@ -2634,7 +2637,7 @@ html.intro-active .intro3d-overlay {
   bottom: 0;
   width: 11cqw;
   height: 2.2cqw;
-  background: #2563EB;
+  background: #CA8A04;
 }
 
 .intro3d-arm-left {
@@ -2650,7 +2653,7 @@ html.intro-active .intro3d-overlay {
 .intro3d-pillar-body {
   width: 22cqw;
   height: 23cqw;
-  background: #2563EB;
+  background: #CA8A04;
   transform-origin: center bottom;
 }
 
@@ -2678,7 +2681,7 @@ html.intro-active .intro3d-overlay {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #2563EB;
+  background: #CA8A04;
 }
 
 .intro3d-perspective-grid {
@@ -2817,7 +2820,7 @@ html.intro-active .intro3d-overlay {
 }
 
 .intro3d-a-slash-path {
-  stroke: #FACC15;
+  stroke: #FFFFFF;
   stroke-width: 15;
   stroke-linecap: butt;
   fill: none;

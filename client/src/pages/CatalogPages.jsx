@@ -50,7 +50,7 @@ export function CategoriesPage({ theme = 'light' }) {
                 <SpotlightCard
                   key={key}
                   theme={isDark ? 'dark' : 'light'}
-                  spotlightColor="#2563eb"
+                  spotlightColor="#eab308"
                   intensity={0.12}
                   borderGlow={0.75}
                   className="category-card spotlight-category-card"
@@ -58,13 +58,13 @@ export function CategoriesPage({ theme = 'light' }) {
                 >
                   <a href={`#/category/${key}`} className="category-card-inner">
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-                      <span style={{ fontSize: 12.5, fontWeight: 600, color: 'var(--blue)', background: 'var(--ground-ice)', padding: '4px 10px', borderRadius: 999 }}>
+                      <span style={{ fontSize: 12.5, fontWeight: 600, color: 'var(--accent-text)', background: 'var(--ground-ice)', padding: '4px 10px', borderRadius: 999 }}>
                         {c.services.length} Services
                       </span>
                     </div>
                     <h2 className="category-card-title">{c.name}</h2>
                     <p className="category-card-desc">{c.desc}</p>
-                    <span style={{ marginTop: 16, fontSize: 13.5, fontWeight: 600, color: 'var(--blue)' }}>Explore Services →</span>
+                    <span style={{ marginTop: 16, fontSize: 13.5, fontWeight: 600, color: 'var(--accent-text)' }}>Explore Services →</span>
                   </a>
                 </SpotlightCard>
               );
@@ -115,7 +115,7 @@ export function CategoryDetailPage({ categorySlug, selectedState, selectedDistri
               <SpotlightCard
                 key={srvKey}
                 theme={isDark ? 'dark' : 'light'}
-                spotlightColor="#2563eb"
+                spotlightColor="#eab308"
                 intensity={0.13}
                 borderGlow={0.75}
                 className="service-card spotlight-service-card"
@@ -125,7 +125,7 @@ export function CategoryDetailPage({ categorySlug, selectedState, selectedDistri
                   <p className="service-card-desc">{s.subtitle}</p>
                   <div className="service-card-meta" style={{ justifyContent: 'space-between', width: '100%' }}>
                     <span>{s.timeline}</span>
-                    <span style={{ color: 'var(--blue)', fontWeight: 600 }}>View Details →</span>
+                    <span style={{ color: 'var(--accent-text)', fontWeight: 600 }}>View Details →</span>
                   </div>
                 </a>
               </SpotlightCard>

@@ -140,7 +140,7 @@ export default function IntroAnimation({ active = true, onExitStart, onComplete 
       tlRef.current = tl;
 
       // Initial states (t = 0)
-      tl.set(bgEl, { backgroundColor: '#2563EB' }, 0);
+      tl.set(bgEl, { backgroundColor: '#FACC15' }, 0);
       tl.set(whiteCubeScene, { autoAlpha: 1 }, 0);
       tl.set(
         whiteCube,
@@ -154,7 +154,7 @@ export default function IntroAnimation({ active = true, onExitStart, onComplete 
       tl.set(navyCubesScene, { autoAlpha: 0 }, 0);
       tl.set([nc0, nc1, nc2], { scale: 0.35, autoAlpha: 0 }, 0);
       tl.set(gridLayer, { autoAlpha: 0 }, 0);
-      tl.set(gridTile, { scale: 0.05, borderRadius: '50%', backgroundColor: '#2563EB' }, 0);
+      tl.set(gridTile, { scale: 0.05, borderRadius: '50%', backgroundColor: '#CA8A04' }, 0);
       tl.set(yellowDot, { scale: 0, autoAlpha: 0 }, 0);
       tl.set(wipeOffwhite, { autoAlpha: 0, clipPath: 'circle(0% at 50% 50%)' }, 0);
       tl.set(sparkles, { scale: 0, autoAlpha: 0 }, 0);
@@ -212,7 +212,7 @@ export default function IntroAnimation({ active = true, onExitStart, onComplete 
       // Beat 4: 2.50–3.00s · Perspective grid tile + swinging letters + 2.80 yellow pop -> 3.00 yellow tile
       tl.set(gridLayer, { autoAlpha: 1 }, 2.42);
       tl.to(gridTile, { scale: 1.04, borderRadius: '44%', duration: 0.26, ease: 'power3.out' }, 2.42);
-      tl.set(bgEl, { backgroundColor: '#2563EB' }, 2.66);
+      tl.set(bgEl, { backgroundColor: '#CA8A04' }, 2.66);
 
       const swingStart = [
         { x: '-27cqw', y: '-8cqw', rotationZ: -24, rotationY: 22, rotationX: 8, scale: 1 },
@@ -315,9 +315,9 @@ export default function IntroAnimation({ active = true, onExitStart, onComplete 
         );
       });
 
-      // 5.00s: Hard cut -> blue bg + white letters, settled by 5.30s
-      tl.set(bgEl, { backgroundColor: '#2563EB' }, 5.00);
-      tl.set(wordmarkEl, { color: '#FFFFFF' }, 5.00);
+      // 5.00s: Hard cut -> yellow bg + navy letters, settled by 5.30s
+      tl.set(bgEl, { backgroundColor: '#FACC15' }, 5.00);
+      tl.set(wordmarkEl, { color: '#14213D' }, 5.00);
       if (charSpans[3]) {
         tl.to(charSpans[3], { rotationZ: 0, y: 0, duration: 0.24, ease: 'power2.inOut' }, 5.04);
       }
@@ -479,13 +479,13 @@ export default function IntroAnimation({ active = true, onExitStart, onComplete 
 
         <div className="intro3d-sparkles-layer" aria-hidden="true">
           <svg className="intro3d-sparkle" id="intro3d-sp-0" style={{ '--star-size': '6cqw' }} viewBox="0 0 64 64">
-            <path fill="#2563EB" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />
+            <path fill="#CA8A04" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />
           </svg>
           <svg className="intro3d-sparkle" id="intro3d-sp-1" style={{ '--star-size': '6.5cqw' }} viewBox="0 0 64 64">
             <path fill="#FACC15" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />
           </svg>
           <svg className="intro3d-sparkle" id="intro3d-sp-2" style={{ '--star-size': '13cqw' }} viewBox="0 0 64 64">
-            <path fill="#2563EB" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />
+            <path fill="#CA8A04" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />
           </svg>
           <svg className="intro3d-sparkle" id="intro3d-sp-3" style={{ '--star-size': '5cqw' }} viewBox="0 0 64 64">
             <path fill="#FACC15" d="M32 0 C34 22 42 30 64 32 C42 34 34 42 32 64 C30 42 22 34 0 32 C22 30 30 22 32 0 Z" />

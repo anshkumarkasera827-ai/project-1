@@ -17,7 +17,7 @@ function StateHeader() {
           key={st}
           className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold ${
             idx === 0
-              ? 'bg-[var(--blue)] text-white'
+              ? 'bg-[var(--blue)] text-[var(--accent-ink)]'
               : idx === 1
                 ? 'bg-[var(--surface-navy)] text-white border border-[var(--border-input)]'
                 : 'bg-[var(--surface-card)] text-[var(--text-primary)] border border-[var(--border-card)]'
@@ -81,10 +81,10 @@ function FeeSplitHeader() {
 function BilingualAiHeader() {
   return (
     <div className="flex flex-1 w-full h-full min-h-[7rem] flex-col justify-center gap-2.5 rounded-xl bg-[var(--surface-navy)] border border-[var(--border-input)] p-4 text-white">
-      <div className="self-end rounded-xl bg-[#2563eb] px-3.5 py-2 text-xs font-medium text-white max-w-[85%]">
+      <div className="self-end rounded-xl bg-[#facc15] px-3.5 py-2 text-xs font-semibold text-[#082747] max-w-[85%]">
         Caste certificate ke liye kya documents chahiye?
       </div>
-      <div className="self-start rounded-xl bg-[var(--surface-navy-deep)] border border-[#1e40af] px-3.5 py-2 text-xs text-[#e2e8f0] max-w-[90%]">
+      <div className="self-start rounded-xl bg-[var(--surface-navy-deep)] border border-[#eab308] px-3.5 py-2 text-xs text-[#e2e8f0] max-w-[90%]">
         Aadhaar ID, niwas praman, photo aur Swaghosna Patra — state e-District portal link ready.
       </div>
     </div>
@@ -95,7 +95,7 @@ function CategoriesHeader() {
   const dots = [
     { label: 'Jan Seva', color: '#f97316' },
     { label: 'Railway', color: '#facc15' },
-    { label: 'Banking', color: '#2563eb' },
+    { label: 'Banking', color: '#eab308' },
     { label: 'Health', color: '#16a34a' }
   ];
   return (
@@ -116,7 +116,7 @@ const BENTO_ITEMS = [
     description: 'Select your state & district once to jump straight to your official local portal.',
     href: '#/service/caste-certificate',
     header: <StateHeader />,
-    icon: <IconMapPin className="h-5 w-5 text-[var(--blue)]" />,
+    icon: <IconMapPin className="h-5 w-5 text-[var(--accent-text)]" />,
     colSpan: ''
   },
   {
@@ -140,7 +140,7 @@ const BENTO_ITEMS = [
     description: 'Ask about documents, eligibility, or timelines in simple Hindi or English and jump directly to matching checklists.',
     href: '#/ai',
     header: <BilingualAiHeader />,
-    icon: <IconSparkles className="h-5 w-5 text-[var(--blue)]" />,
+    icon: <IconSparkles className="h-5 w-5 text-[var(--accent-text)]" />,
     colSpan: 'md:col-span-2'
   },
   {
@@ -176,7 +176,7 @@ export default function CitizenBentoSection() {
               title={
                 <a
                   href={item.href}
-                  className="text-[var(--text-primary)] hover:text-[var(--blue)] after:absolute after:inset-0 focus-visible:outline-none"
+                  className="text-[var(--text-primary)] hover:text-[var(--accent-text)] after:absolute after:inset-0 focus-visible:outline-none"
                 >
                   {item.title}
                 </a>
